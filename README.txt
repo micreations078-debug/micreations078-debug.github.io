@@ -1,19 +1,16 @@
-MI CREATIONS CUSTOMER WEBSITE
-==============================
+MI CREATIONS WEBSITE - UPDATED PRODUCT DESIGN
 
-Files:
-- index.html   Main website
-- styles.css   Orange/white responsive styling
-- script.js    English/Sinhala toggle, product filters, WhatsApp order links
+Two pages:
+- index.html: approved homepage reference image with clickable areas
+- products.html: rebuilt as editable HTML/CSS using the supplied product-page design as its layout reference
+- styles.css: responsive styling, smaller crisp text, orange graphic panels and layout
+- assets/mi-creations-logo.webp: provided MI Creations logo
+- assets/homepage-reference.jpg: supplied homepage reference image
+- assets/product-showcase.png: newly generated high-resolution product still-life image used on Products page
 
-Preview:
-Open index.html in Chrome or Edge.
+Products page has editable HTML text and prices (not flattened into a low-resolution image). It includes:
+Photo Frames; frame prices; collage editing Rs. 300; Plymount add Rs. 200; Normal White Mug; Heart Handle + Inner Colour Mug; Magic Mug; Custom Gifts; islandwide delivery and WhatsApp contact.
 
-Before publishing:
-1. Replace the illustrated product placeholders with real MI Creations product photos.
-2. Confirm current product prices and add prices for mugs/gifts if you want them shown.
-3. Add the shop's exact address, opening hours, social links and logo if desired.
-4. Upload the folder contents to a static web host (for example GitHub Pages or Netlify).
-
-WhatsApp number currently configured: +94 70 260 8078
-This is a front-end starter website. It does not take online card payments or store customer orders in a database; order enquiries open WhatsApp.
+Mug prices are not displayed because none have been confirmed.
+Preview by extracting the ZIP and opening index.html. Click Products in the homepage to open products.html.
+No changes have been made to GitHub or the live site.
